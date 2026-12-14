@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.env*
+state/
+*.sqlite*
+.DS_Store
+
+data/invoices/
